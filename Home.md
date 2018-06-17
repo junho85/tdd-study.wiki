@@ -2,12 +2,12 @@ Welcome to the tdd-study wiki!
 
 ## I부 화폐 예제
 
-* [1장](https://github.com/junho85/tdd-study/wiki/1%EC%9E%A5-%EB%8B%A4%EC%A4%91-%ED%86%B5%ED%99%94%EB%A5%BC-%EC%A7%80%EC%9B%90%ED%95%98%EB%8A%94-Money-%EA%B0%9D%EC%B2%B4)
-* [2장]
-* [3장]
-* [4장](https://github.com/junho85/tdd-study/wiki/4%EC%9E%A5)
-* [5장](https://github.com/junho85/tdd-study/wiki/5%EC%9E%A5)
-* [6장](https://github.com/junho85/tdd-study/wiki/6%EC%9E%A5-%EB%8F%8C%EC%95%84%EC%98%A8-'%EB%AA%A8%EB%91%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%8F%89%EB%93%B1')
+* [1장 다중 통화를 지원하는 Money 객체](https://github.com/junho85/tdd-study/wiki/1%EC%9E%A5-%EB%8B%A4%EC%A4%91-%ED%86%B5%ED%99%94%EB%A5%BC-%EC%A7%80%EC%9B%90%ED%95%98%EB%8A%94-Money-%EA%B0%9D%EC%B2%B4)
+* [2장 타락한 객체](https://github.com/junho85/tdd-study/wiki/2%EC%9E%A5-%ED%83%80%EB%9D%BD%ED%95%9C-%EA%B0%9D%EC%B2%B4)
+* [3장 모두를 위한 평등](https://github.com/junho85/tdd-study/wiki/3%EC%9E%A5-%EB%AA%A8%EB%91%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%8F%89%EB%93%B1)
+* [4장 프라이버시](https://github.com/junho85/tdd-study/wiki/4%EC%9E%A5)
+* [5장 솔직히 말하자면](https://github.com/junho85/tdd-study/wiki/5%EC%9E%A5)
+* [6장 돌아온 '모두를 위한 평등'](https://github.com/junho85/tdd-study/wiki/6%EC%9E%A5-%EB%8F%8C%EC%95%84%EC%98%A8-'%EB%AA%A8%EB%91%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%8F%89%EB%93%B1')
 * [7장 사과와 오렌지](https://github.com/junho85/tdd-study/wiki/7%EC%9E%A5-%EC%82%AC%EA%B3%BC%EC%99%80-%EC%98%A4%EB%A0%8C%EC%A7%80)
 * [8장 객체 만들기](https://github.com/junho85/tdd-study/wiki/8%EC%9E%A5-%EA%B0%9D%EC%B2%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 * [9장 우리가 사는 시간](https://github.com/junho85/tdd-study/wiki/9%EC%9E%A5-%EC%9A%B0%EB%A6%AC%EA%B0%80-%EC%82%AC%EB%8A%94-%EC%8B%9C%EA%B0%84)
@@ -21,6 +21,10 @@ Welcome to the tdd-study wiki!
 * [17장 Money 회고](https://github.com/junho85/tdd-study/wiki/17%EC%9E%A5-Money-%ED%9A%8C%EA%B3%A0-Money-Retrospective)
 
 ## II 부 xUnit 예시
+...
+
+## III 부 
+...
 
 ## 참고
 * https://www.eecs.yorku.ca/course_archive/2003-04/W/3311/sectionM/case_studies/money/KentBeck_TDD_byexample.pdf
