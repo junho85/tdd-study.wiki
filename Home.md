@@ -1,5 +1,10 @@
 Welcome to the tdd-study wiki!
 
+## I부 화폐 예제
+
+* [1장]
+* [2장]
+* [3장]
 * [4장](https://github.com/junho85/tdd-study/wiki/4%EC%9E%A5)
 * [5장](https://github.com/junho85/tdd-study/wiki/5%EC%9E%A5)
 * [6장](https://github.com/junho85/tdd-study/wiki/6%EC%9E%A5-%EB%8F%8C%EC%95%84%EC%98%A8-'%EB%AA%A8%EB%91%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%8F%89%EB%93%B1')
@@ -11,6 +16,11 @@ Welcome to the tdd-study wiki!
 * [12장 드디어, 더하기](https://github.com/junho85/tdd-study/wiki/12%EC%9E%A5-%EB%93%9C%EB%94%94%EC%96%B4,-%EB%8D%94%ED%95%98%EA%B8%B0)
 * [13장 진짜로 만들기](https://github.com/junho85/tdd-study/wiki/13%EC%9E%A5-%EC%A7%84%EC%A7%9C%EB%A1%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0-Make-It)
 * [14장 바꾸기](https://github.com/junho85/tdd-study/wiki/14%EC%9E%A5-%EB%B0%94%EA%BE%B8%EA%B8%B0-Change)
+* [15장 서로 다른 통화 더하기](https://github.com/junho85/tdd-study/wiki/15%EC%9E%A5-%EC%84%9C%EB%A1%9C-%EB%8B%A4%EB%A5%B8-%ED%86%B5%ED%99%94-%EB%8D%94%ED%95%98%EA%B8%B0-Mixed-Currencies)
+* [16장 드디어, 추상화](https://github.com/junho85/tdd-study/wiki/16%EC%9E%A5-%EB%93%9C%EB%94%94%EC%96%B4,-%EC%B6%94%EC%83%81%ED%99%94-Abstraction,-Finally)
+* [17장 Money 회고](https://github.com/junho85/tdd-study/wiki/17%EC%9E%A5-Money-%ED%9A%8C%EA%B3%A0-Money-Retrospective)
+
+## II 부 xUnit 예시
 
 ## 참고
 * https://www.eecs.yorku.ca/course_archive/2003-04/W/3311/sectionM/case_studies/money/KentBeck_TDD_byexample.pdf
