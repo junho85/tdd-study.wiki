@@ -11,3 +11,6 @@ Welcome to the tdd-study wiki!
 * 12장
 * 13장
 * 14장
+
+## 참고
+* https://www.eecs.yorku.ca/course_archive/2003-04/W/3311/sectionM/case_studies/money/KentBeck_TDD_byexample.pdf
