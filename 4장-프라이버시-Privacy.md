@@ -1,13 +1,16 @@
+## 4장. 프라이버시
+Privacy
+
 TODO
 ```
 amount를 private으로 만들기
 ```
 
-동치성(equality)문제를 정의했음. 이를 이용하여 테스트가 조금 더 많은 이야기를 해줄 수 있도록 만들기.
-개념적으로 Dollar.times() 연산은 호출을 받은 객체의 값에 인자로 받은 곱수만큼 곱한 값을 갖는 Dollar를 반환해야 함.
-하지만 테스트는 그렇지 않음.
+동치성(equality)문제를 정의했음. 이를 이용하여 테스트가 조금 더 많은 이야기를 해줄 수 있도록 만들기.  
+개념적으로 Dollar.times() 연산은 호출을 받은 객체의 값에 인자로 받은 곱수만큼 곱한 값을 갖는 Dollar를 반환해야 함.  
+하지만 테스트는 그렇지 않음.  
 
-product.amount 와 10 으로 비교하는데 이를 Dollar 로 비교 할 것임
+product.amount 와 10 으로 비교하는데 이를 Dollar 로 비교 할 것임  
 
 ```java
 assertThat(product.amount).isEqualTo(10);
