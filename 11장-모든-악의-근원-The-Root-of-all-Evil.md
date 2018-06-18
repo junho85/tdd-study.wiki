@@ -1,9 +1,28 @@
-## 11장. 몯느 악의 근원
+## 11장. 모든 악의 근원
 The Root of all Evil
+
+요약
+* 하위 클래스 Dollar, Franc 제거
+* 불필요 테스트 제거
 
 TODO
 ```
-Dollar/Franc 중복
+$5 + 10CHF = $10(환율이 2:1일 경우)
+(완료) $5 x 2 = $10
+(완료) amount를 private으로 만들기
+(완료) Dollar 부작용?
+Money 반올림?
+(완료) equals()
+hashCode()
+Equal null
+Equal object
+(완료) 5CHF x 2 = 10CHF
+* (진행) Dollar/Franc 중복
+(완료) 공용 equals
+(완료) 공용 times
+(완료) Franc와 Dollar 비교하기
+(완료) 통화?
+testFrancMultiplication 제거
 ```
 "testFrancMultiplication 제거" 도 할 것이다.
 

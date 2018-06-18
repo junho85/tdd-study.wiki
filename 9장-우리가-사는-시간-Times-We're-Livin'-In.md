@@ -3,9 +3,31 @@ Times We're Livin' In
 
 영어에서 시간과 곱하기가 모두 time
 
+요약
+* 통화 개념 도입.
+* currency 변수 선언과 currency() 구현을 위로 올림
+* 생성자가 동일해졌음. 구현을 상위 클래스에 올림
+* TDD 작업 보폭은 알아서 조절한다
+  * 답답하면 넓히고, 불안하면 줄이고
+
 TODO
 ```
-통화?
+$5 + 10CHF = $10(환율이 2:1일 경우)
+(완료) $5 x 2 = $10
+(완료) amount를 private으로 만들기
+(완료) Dollar 부작용?
+Money 반올림?
+(완료) equals()
+hashCode()
+Equal null
+Equal object
+(완료) 5CHF x 2 = 10CHF
+Dollar/Franc 중복
+(완료) 공용 equals
+공용 times
+(완료) Franc와 Dollar 비교하기
+(진행) 통화?
+testFrancMultiplication 제거
 ```
 
 통화 개념을 어떻게 테스트

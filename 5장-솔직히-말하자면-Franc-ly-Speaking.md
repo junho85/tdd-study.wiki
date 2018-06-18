@@ -1,9 +1,23 @@
 ## 5장. 솔직히 말하자면
 Franc-ly Speaking
 
+요약
+* 첫번째 할일에 가기에는 멀다.
+* Dollar 말고 Franc 도 추가 하자.
+* 일단 복붙. 중복이 많이 생김.
+
 TODO
 ```
-5CHF x 2 = 10CHF
+$5 + 10CHF = $10(환율이 2:1일 경우)
+(완료) $5 x 2 = $10
+(완료) amount를 private으로 만들기
+(완료) Dollar 부작용?
+Money 반올림?
+(완료) equals()
+hashCode()
+Equal null
+Equal object
+* (진행) 5CHF x 2 = 10CHF
 ```
 
 Dollar 테스트 복사한 후 Franc 에 맞게 수정

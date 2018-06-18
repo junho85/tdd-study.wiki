@@ -1,9 +1,30 @@
 ## 8장. 객체 만들기
 Makin' Objects
 
+요약
+* times() 가 거의 같음. Money 를 반환하게 해서 비슷하게 만듦
+* Money 두 하위 클래스 제거 해도 될 거 같음. 따로 있는게 쓸모가 없음.
+* 하위 클래스 직접적인 참조를 줄여서 추후 제거 할 수 있는데 도움이 되도록 작업 하자
+* Money 에 Dollar 를 반환하는 팩토리 메서드 도입해서 직접적인 참조를 줄인다.
+* 다음장에서 times() 중복을 걷어낼 것임.
+
 TODO
 ```
-Dollar/Franc 중복
+$5 + 10CHF = $10(환율이 2:1일 경우)
+(완료) $5 x 2 = $10
+(완료) amount를 private으로 만들기
+(완료) Dollar 부작용?
+Money 반올림?
+(완료) equals()
+hashCode()
+Equal null
+Equal object
+(완료) 5CHF x 2 = 10CHF
+(진행) Dollar/Franc 중복
+(완료) 공용 equals
+공용 times
+(앞장에서 완료) Franc와 Dollar 비교하기
+통화?
 ```
 
 두 times() 구현 코드가 거의 똑같음

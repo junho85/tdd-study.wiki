@@ -1,9 +1,23 @@
 ## 4장. 프라이버시
 Privacy
 
+요약
+* 동치성문제를 해결하기 위해 Dollar 반환하도록 변경
+* 하다 보니 임시 변수 product 는 쓸모 없음. 인라인
+* 그렇게 하고 나니 amount 직접 사용할 일 없음. private 로 바꾸기.
+
+
 TODO
 ```
-amount를 private으로 만들기
+$5 + 10CHF = $10(환율이 2:1일 경우)
+(완료) $5 x 2 = $10
+* (진행) amount를 private으로 만들기
+(완료) Dollar 부작용?
+Money 반올림?
+(완료) equals()
+hashCode()
+Equal null
+Equal object
 ```
 
 동치성(equality)문제를 정의했음. 이를 이용하여 테스트가 조금 더 많은 이야기를 해줄 수 있도록 만들기.  

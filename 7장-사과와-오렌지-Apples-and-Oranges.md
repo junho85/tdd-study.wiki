@@ -1,8 +1,25 @@
 ## 7장 사과와 오렌지
 
+요약
+* Franc 와 Dollar 를 구분 하도록 처리 필요
+* 통화 개념이 없어서 일단 클래스 비교
+
 TODO
 ```
-Franc와 Dollar 비교하기
+$5 + 10CHF = $10(환율이 2:1일 경우)
+(완료) $5 x 2 = $10
+(완료) amount를 private으로 만들기
+(완료) Dollar 부작용?
+Money 반올림?
+(완료) equals()
+hashCode()
+Equal null
+Equal object
+(완료) 5CHF x 2 = 10CHF
+Dollar/Franc 중복
+(앞장에서 완료) 공용 equals
+공용 times
+(진행) Franc와 Dollar 비교하기
 ```
 
 You can't compare apple and oranges. 서로 다른 걸 비교할 수 없다.
