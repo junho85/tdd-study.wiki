@@ -52,14 +52,19 @@ public int amount;
 private int amount;
 ```
 
-DONE
+TODO
 ```
-amount를 private으로 만들기
+(완료) amount를 private으로 만들기
 ```
+
 할일 하나 했지만, 위험한 상황을 만들었다  
-만약 동치성 테스트가 동치성에 대한 코드가 정확히 작동한다는 것을 검증하는 데 실패한다면, 곱하기 테스트 역시 곱하기에 대한 코드가 정확하게 작동한다는 것을 검증하는 데 실패하게 된다. 이것은 TDD를 하면서 적극적으로 관리해야 할 위험 요소  
-우리는 완벽함을 위해 노력하지는 않는다. We aren’t striving for perfection.
-모든 것을 코드와 테스트의 두 가지 방법으로 말하면서 우리는 자신감을 갖고 앞으로 나아갈 수 있는 결함을 줄이기를 희망한다. By saying everything two ways, as both code and tests, we hope to reduce our defects enough to move forward with confidence.  
+만약 동치성 테스트가 동치성에 대한 코드가 정확히 작동한다는 것을 검증하는 데 실패한다면, 곱하기 테스트 역시 곱하기에 대한 코드가 정확하게 작동한다는 것을 검증하는 데 실패하게 된다.  
+이것은 TDD를 하면서 적극적으로 관리해야 할 위험 요소  
+우리는 완벽함을 위해 노력하지는 않는다.
+* 조금 늬앙스가 이상함. "우리는 완벽을 추구하지 않는다". 가 나을듯
+* 원문: We aren’t striving for perfection.
+모든 것을 코드와 테스트의 두 가지 방법으로 말하면서 우리는 자신감을 갖고 앞으로 나아갈 수 있는 결함을 줄이기를 희망한다.
+* By saying everything two ways, as both code and tests, we hope to reduce our defects enough to move forward with confidence.  
 
 
 

@@ -14,7 +14,7 @@ $5 + 10CHF = $10(환율이 2:1일 경우)
 간단한 예, $5 + $5 = $10 에서 시작해보자.
 
 
-
+testSimpleAddition 테스트 작성. plus(Money) 메서드.
 ```java
 public void testSimpleAddition() {
     Money sum = Money.dollar(5).plus(Money.dollar(5));
@@ -33,8 +33,7 @@ Money plus(Money addend) {
 ```
 테스트 통과
 
-속도를 좀 내보려고 한다.  
-테스트를 작성하는 속도를 늦추겠음.  
+속도를 좀 내보려고 한다. 테스트를 작성하는 속도를 늦추겠음.  
 
 설계상 가장 어려운 제약은 다중 통화 사용에 대한 내용을 시스템의 나머지 코드에게 숨기고 싶다는 점  
 한 가지 가능한 전략은 모든 내부값을 참조통화로 전환하는 것  

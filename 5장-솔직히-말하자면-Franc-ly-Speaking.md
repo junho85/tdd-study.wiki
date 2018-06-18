@@ -53,11 +53,12 @@ public class Franc {
 
 아무튼 5CHF x 2 = 10CHF 했음
 
-TODO 추가
+TODO
 ```
-Dollar/Franc 중복
-공용 equals
-공용 times
+(완료) 5CHF x 2 = 10CHF
+(추가) Dollar/Franc 중복
+(추가) 공용 equals
+(추가) 공용 times
 ```
 
 중복이 엄청나게 많아졌다. 다음 테스트 작성하기 전에 이것들을 제거해야 함.  

@@ -26,9 +26,9 @@ return amount == money.amount
 좀 지저분해 보인다. 통화 (currency) 개념이 없다. 앞으로 도입 할거지만 잠시동안은 이대로 둠.
 
 
-TODO 추가
+TODO
 ```
-통화
+(추가) 통화
 ```
 
 검토
